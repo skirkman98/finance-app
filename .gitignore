@@ -1,0 +1,6 @@
+# Real bundles hold personal data: never commit them
+*.local.json
+finance-bundle*.json
+!sample/sample-bundle.json
+.DS_Store
+dist/
